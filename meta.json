@@ -1,0 +1,44 @@
+{
+ "id": "w089",
+ "repo": "kasen-utaawase",
+ "repository": "https://github.com/boku-kai/kasen-utaawase",
+ "title": "歌仙歌合",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Kasen_utaawase2.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kasen_utaawase2.JPG",
+   "width": 1392,
+   "height": 1000,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "Portfolio of National tresures Volume 2nd, Association of Cultural Properties, Tokyo, 1953-03-30",
+   "description": "Vertical Poetry Contest of Great Poets (KESEN UTAAWASE), ink on ornamented paper, Heian Period, Japan, KUBOSO memorial Museum, Izumi, Osaka, Japan",
+   "date": "11th centurydate QS:P,+1050-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Kasen_Utaawase.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kasen_Utaawase.jpg",
+   "width": 573,
+   "height": 399,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "[1]",
+   "description": "Poetry Contest of Great Poets (歌仙歌合, kasen utaawase)",
+   "date": "mid 11th century"
+  }
+ ],
+ "books": []
+}
